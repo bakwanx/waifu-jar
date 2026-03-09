@@ -1,0 +1,8 @@
+{
+  "chat_model": "mistral",
+  "vision_model": "llava",
+  "blocked_topics": [],
+  "camera_interval_seconds": 30,
+  "memory_recall_count": 4,
+  "max_history_turns": 10
+}
